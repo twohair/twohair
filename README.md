@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:6366f1,100:a855f7&height=210&section=header&text=twohair&fontSize=76&fontColor=ffffff&fontAlignY=36&desc=Electronic%20Information%20Engineering%20%C2%B7%20Vue%20%2F%20TypeScript%20%2F%20uni-app&descAlignY=58&descSize=15&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+twohair+%F0%9F%91%8B;Vue3+%C2%B7+TypeScript+%C2%B7+uni-app+%C2%B7+Vite;%E6%8A%8A%E6%83%B3%E6%B3%95%E5%81%9A%E6%88%90%E8%83%BD%E8%B7%91%E7%9A%84%E4%BA%A7%E5%93%81;Always+shipping%2C+always+refactoring" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=800&color=38BDF8&center=true&vCenter=true&width=780&lines=Hi%2C+I%27m+twohair+%F0%9F%91%8B;Vue3+%C2%B7+TypeScript+%C2%B7+uni-app+%C2%B7+Vite;Turning+ideas+into+things+that+ship;Always+shipping%2C+always+refactoring" alt="typing"/>
 
 <a href="https://github.com/twohair"><img src="https://komarev.com/ghpvc/?username=twohair&label=PROFILE+VIEWS&color=6366f1&style=for-the-badge" alt="views"/></a>
 <img src="https://img.shields.io/github/followers/twohair?label=FOLLOWERS&style=for-the-badge&color=22d3ee&logo=github&logoColor=white" alt="followers"/>
@@ -10,15 +10,15 @@
 
 </div>
 
-## 🧭 关于我
+## About Me
 
-- 🎓 南通理工学院 · 电子信息工程
-- 💻 日常折腾 **Vue 3 / TypeScript / uni-app**：小程序、H5、无人零售这类要跑在真机上的东西
-- ⚙️ 对构建链有点执念：**Vite 插件、Monorepo、组件库、按需加载、构建提速**
-- 🌱 最近在摸 **uni-app x**、鸿蒙 ArkTS，顺手写点 Node / Java 服务端
-- ⚡ 信条：**能用一行配置解决的，绝不手写十行代码**
+- 🎓 Electronic Information Engineering @ Nantong Polytechnic College
+- 💻 Mostly building with **Vue 3 / TypeScript / uni-app** — mini programs, H5, and unmanned retail apps that have to survive on real devices
+- ⚙️ Slightly obsessed with the build chain: **Vite plugins, monorepos, component libraries, tree-shaking, faster builds**
+- 🌱 Currently exploring **uni-app x** and **HarmonyOS ArkTS**, plus a bit of Node / Java on the server side
+- ⚡ Motto: **if one line of config can do it, never hand-write ten lines of code**
 
-## 🛠 技术栈
+## Tech Stack
 
 <div align="center">
 
@@ -35,7 +35,7 @@
 
 </div>
 
-## 📊 GitHub 数据
+## GitHub Stats
 
 <div align="center">
 
@@ -48,17 +48,17 @@
 
 </div>
 
-## 🚀 精选项目
+## Featured Projects
 
-| 项目 | 一句话 | 栈 |
+| Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[wotmart-x](https://github.com/twohair/wotmart-x)** | 无人驿站 · WotMart 24H 新零售点单与无人门店全链路应用 | `TypeScript` `uni-app x` |
-| **[small-case](https://github.com/twohair/small-case)** | 零散小案例合集，边写边记 ⭐ 2 | `Vue` |
-| **[vite-plus-tanstack](https://github.com/twohair/vite-plus-tanstack)** | Vite + TanStack 试验田，折腾构建与数据层 | `TypeScript` |
-| **[Harmony-App-Demo](https://github.com/twohair/Harmony-App-Demo)** | 鸿蒙 ArkTS 上手记录 | `TypeScript` |
-| **[x-crawl-demo](https://github.com/twohair/x-crawl-demo)** | 爬点东西，顺便压测下 Node | `TypeScript` |
+| **[wotmart-x](https://github.com/twohair/wotmart-x)** | Unmanned 24/7 convenience store — end-to-end ordering and self-service flow for an unmanned retail store | `TypeScript` `uni-app x` |
+| **[small-case](https://github.com/twohair/small-case)** | A grab bag of small demos, written while learning ⭐ 2 | `Vue` |
+| **[vite-plus-tanstack](https://github.com/twohair/vite-plus-tanstack)** | Playground for Vite + TanStack: build pipeline and data layer experiments | `TypeScript` |
+| **[Harmony-App-Demo](https://github.com/twohair/Harmony-App-Demo)** | Notes and demos from getting started with HarmonyOS ArkTS | `TypeScript` |
+| **[x-crawl-demo](https://github.com/twohair/x-crawl-demo)** | Scraping experiments that double as a stress test for Node | `TypeScript` |
 
-## 📮 找我
+## Get in Touch
 
 <p align="center">
   <a href="https://github.com/twohair"><img src="https://img.shields.io/badge/GitHub-twohair-181717?style=for-the-badge&logo=github&logoColor=white" alt="github"/></a>
